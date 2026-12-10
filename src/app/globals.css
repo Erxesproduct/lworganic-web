@@ -1,0 +1,197 @@
+@import "tailwindcss";
+
+:root {
+  --plum-deep: #1e0d17;
+  --plum-velvet: #2c1323;
+  --plum-wine: #471c36;
+  --emerald-deep: #0e2c24;
+  --emerald-jade: #166f52;
+  --emerald-bright: #229872;
+  --gold-antique: #c89b45;
+  --gold-flame: #ecc878;
+  --gold-soft: #f5dfb0;
+  --crimson-rose: #8e2443;
+  --crimson-petal: #b53459;
+  --silk-cream: #fbf4ea;
+  --silk-blush: #f4e6d7;
+  --silk-card: #fffaf3;
+  --ink-plum: #23101b;
+  --ink-muted: #664a59;
+}
+
+@theme inline {
+  --font-sans: var(--font-montserrat), "Montserrat", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-cormorant), "Cormorant Garamond", Georgia, serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--silk-cream);
+  color: var(--ink-plum);
+}
+
+body {
+  background: radial-gradient(
+      circle at 12% 0%,
+      rgba(212, 164, 76, 0.12),
+      transparent 42%
+    ),
+    radial-gradient(
+      circle at 88% 12%,
+      rgba(142, 36, 67, 0.08),
+      transparent 38%
+    ),
+    var(--silk-cream);
+  color: var(--ink-plum);
+  font-family: var(--font-montserrat), "Montserrat", system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
+}
+
+.font-display {
+  font-family: var(--font-cormorant), "Cormorant Garamond", Georgia, serif;
+}
+
+/* Jewel Candlelight Surfaces */
+.velvet-atelier-bg {
+  background: radial-gradient(
+      ellipse 70% 60% at 75% 35%,
+      rgba(236, 200, 120, 0.2),
+      transparent 60%
+    ),
+    radial-gradient(
+      ellipse 55% 65% at 15% 85%,
+      rgba(22, 111, 82, 0.34),
+      transparent 65%
+    ),
+    linear-gradient(135deg, #1b0b15 0%, #2e1324 46%, #122e26 100%);
+}
+
+.emerald-salon-bg {
+  background: radial-gradient(
+      ellipse 60% 60% at 85% 20%,
+      rgba(212, 164, 76, 0.22),
+      transparent 58%
+    ),
+    radial-gradient(
+      ellipse 55% 60% at 10% 90%,
+      rgba(142, 36, 67, 0.28),
+      transparent 60%
+    ),
+    linear-gradient(145deg, #0d2a22 0%, #153c30 52%, #291220 100%);
+}
+
+.gold-foil-btn {
+  background: linear-gradient(135deg, #d8ab52 0%, #f1cf7f 48%, #c49138 100%);
+  color: #210e18;
+  box-shadow: 0 10px 28px -8px rgba(212, 164, 76, 0.55),
+    inset 0 1px 0 rgba(255, 250, 235, 0.65);
+  transition: transform 240ms cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 240ms ease, filter 240ms ease;
+}
+
+.gold-foil-btn:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.04);
+  box-shadow: 0 16px 34px -8px rgba(236, 200, 120, 0.65),
+    inset 0 1px 0 rgba(255, 255, 255, 0.8);
+}
+
+.velvet-pill-btn {
+  background: linear-gradient(135deg, #321527 0%, #4b1d38 55%, #163d31 100%);
+  color: #fbf4ea;
+  box-shadow: 0 10px 24px -10px rgba(46, 19, 36, 0.6);
+  transition: transform 240ms cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 240ms ease;
+}
+
+.velvet-pill-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 16px 32px -10px rgba(46, 19, 36, 0.72);
+}
+
+.jewel-card {
+  background: linear-gradient(180deg, #fffbf6 0%, #faf1e5 100%);
+  border: 1px solid rgba(200, 155, 69, 0.28);
+  box-shadow: 0 12px 32px -18px rgba(35, 16, 27, 0.22);
+  transition: transform 320ms cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 320ms ease, border-color 320ms ease;
+}
+
+.jewel-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(200, 155, 69, 0.62);
+  box-shadow: 0 22px 44px -18px rgba(44, 19, 35, 0.3),
+    0 0 0 1px rgba(236, 200, 120, 0.22);
+}
+
+/* Candlelight & Ember Keyframes */
+@keyframes candleFlicker {
+  0%,
+  100% {
+    opacity: 0.72;
+    transform: scale(1) translateY(0px);
+  }
+  25% {
+    opacity: 0.92;
+    transform: scale(1.04) translateY(-2px);
+  }
+  50% {
+    opacity: 0.8;
+    transform: scale(0.98) translateY(1px);
+  }
+  75% {
+    opacity: 0.96;
+    transform: scale(1.03) translateY(-1px);
+  }
+}
+
+@keyframes emberFloat {
+  0% {
+    transform: translateY(0px) translateX(0px) scale(0.7);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.85;
+  }
+  80% {
+    opacity: 0.55;
+  }
+  100% {
+    transform: translateY(-120px) translateX(18px) scale(1.15);
+    opacity: 0;
+  }
+}
+
+@keyframes gentleRibbonShine {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.animate-candle-glow {
+  animation: candleFlicker 5.5s ease-in-out infinite;
+}
+
+.animate-ember {
+  animation: emberFloat 9s ease-in-out infinite;
+}
+
+.animate-ribbon-shine {
+  background-size: 200% 200%;
+  animation: gentleRibbonShine 7s ease infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-candle-glow,
+  .animate-ember,
+  .animate-ribbon-shine {
+    animation: none !important;
+  }
+}
