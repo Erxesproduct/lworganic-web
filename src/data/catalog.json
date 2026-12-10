@@ -1,0 +1,1547 @@
+{
+  "importedAt": "2026-12-10T10:41:55.066Z",
+  "sourceDomain": "lworganic.mn",
+  "shop": {
+    "id": 16461,
+    "name": "LW Organic",
+    "tagline": "LW organic DIY House",
+    "logo": "https://cdn.zochil.shop/1237cafa-9c31-44e1-89b5-df4fdf362807.jpg",
+    "phone": "99175760",
+    "email": "amgaa_ts88@yahoo.com",
+    "address": "БЗД, 1-р хороо, сансар 14-01",
+    "facebookUrl": "https://www.facebook.com/LWorganic",
+    "instagramUrl": null,
+    "paymentRule": "Та төлбөрөө 100% урьдчилан шилжүүлснээр таны захиалга баталгаажих болно. Төлбөр дутуу хийгдсэн тохиолдолд хүргэлт хийгдэх боломжгүй болохыг анхаарна уу.",
+    "deliveryRule": "Захиалга баталгаажсанаас хойш 24-48 цагийн дотор хүргэгдэнэ. Хүргэлтийн төлбөр 5,000 төгрөг. Хөдөө орон нутаг руу Монгол шуудан, Нарантуулын өргөтгөлөөс явуулна.",
+    "freeDeliveryThreshold": 500000,
+    "deliveryFeeStandard": 5000,
+    "deliveryFeeExpress": 10000
+  },
+  "categories": [
+    {
+      "id": 192893,
+      "name": "Декор сувинер",
+      "parentId": null,
+      "image": null,
+      "isFeatured": false,
+      "productCount": 10,
+      "children": []
+    },
+    {
+      "id": 118416,
+      "name": "Лаа",
+      "parentId": null,
+      "image": null,
+      "isFeatured": false,
+      "productCount": 31,
+      "children": [
+        {
+          "id": 192858,
+          "name": "Цэцгийн баглаа",
+          "parentId": 118416,
+          "image": null,
+          "isFeatured": false,
+          "productCount": 8,
+          "children": []
+        },
+        {
+          "id": 118420,
+          "name": "Бүгд",
+          "parentId": 118416,
+          "image": null,
+          "isFeatured": false,
+          "productCount": 21,
+          "children": []
+        },
+        {
+          "id": 118419,
+          "name": "Лааны суурь",
+          "parentId": 118416,
+          "image": null,
+          "isFeatured": false,
+          "productCount": 2,
+          "children": []
+        },
+        {
+          "id": 118418,
+          "name": "Хэлбэртэй лаа",
+          "parentId": 118416,
+          "image": null,
+          "isFeatured": false,
+          "productCount": 7,
+          "children": []
+        },
+        {
+          "id": 118417,
+          "name": "Савтай лаа",
+          "parentId": 118416,
+          "image": null,
+          "isFeatured": false,
+          "productCount": 7,
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": 118577,
+      "name": "Саван",
+      "parentId": null,
+      "image": null,
+      "isFeatured": false,
+      "productCount": 1,
+      "children": [
+        {
+          "id": 149769,
+          "name": "Аяга таваг угаагч шингэн саван",
+          "parentId": 118577,
+          "image": null,
+          "isFeatured": false,
+          "productCount": 0,
+          "children": []
+        },
+        {
+          "id": 149768,
+          "name": "Аяга таваг угаагч хатуу саван",
+          "parentId": 118577,
+          "image": null,
+          "isFeatured": false,
+          "productCount": 0,
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": 118575,
+      "name": "Ванны бөмбөлөг, давс",
+      "parentId": null,
+      "image": null,
+      "isFeatured": false,
+      "productCount": 2,
+      "children": [
+        {
+          "id": 118580,
+          "name": "ванны давс",
+          "parentId": 118575,
+          "image": null,
+          "isFeatured": false,
+          "productCount": 0,
+          "children": []
+        },
+        {
+          "id": 118578,
+          "name": "ванны бөмбөлөг",
+          "parentId": 118575,
+          "image": null,
+          "isFeatured": false,
+          "productCount": 0,
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": 118591,
+      "name": "Багц",
+      "parentId": null,
+      "image": null,
+      "isFeatured": false,
+      "productCount": 11,
+      "children": []
+    }
+  ],
+  "products": [
+    {
+      "id": 533697,
+      "slug": "8n-ongiin-laa-davsan-budda-altlag-suur-533697",
+      "name": "8н өнгийн лаа, давсан будда, алтлаг суурь",
+      "price": 130000,
+      "salePrice": null,
+      "discountPercent": null,
+      "stock": 10,
+      "inStock": true,
+      "images": [
+        "https://cdn.zochil.shop/15b35902-2d1c-47fd-84e5-d288e72a0ebe.jpg",
+        "https://cdn.zochil.shop/43b051d3-dcdf-4d9b-af7e-a8eea0b56078.jpg",
+        "https://cdn.zochil.shop/9844e768-6749-44e9-ac6c-2e9d9e180dc8.jpg"
+      ],
+      "shortDescription": "Уут хайрцаг сав баглаа боодолтой",
+      "description": "Уут хайрцаг сав баглаа боодолтой",
+      "categoryId": 118416,
+      "categoryName": "Лаа",
+      "rootCategoryId": 118416,
+      "rootCategoryName": "Лаа",
+      "categoryIds": [
+        118416,
+        118420,
+        118418,
+        192893,
+        118591
+      ],
+      "rootCategoryIds": [
+        118416,
+        192893,
+        118591
+      ],
+      "collectionTag": "decor-souvenir",
+      "occasionTags": [
+        "Энерги ба Аз жаргал",
+        "Дурсгалын сувинер"
+      ],
+      "giftWrapIncluded": true,
+      "options": [],
+      "featured": true,
+      "sku": "LW-533697"
+    },
+    {
+      "id": 503636,
+      "slug": "laan-bagts-suur-dagaldana-503636",
+      "name": "Лаан багц суурь дагалдана",
+      "price": 450000,
+      "salePrice": null,
+      "discountPercent": null,
+      "stock": 5,
+      "inStock": true,
+      "images": [
+        "https://cdn.zochil.shop/eb28e4b8-57e5-40dc-bc15-d4295addbcc8.jpg"
+      ],
+      "shortDescription": "лааны грамаас шалтгаалж 450’000-650’000₮ болно",
+      "description": "Орц найрлага: Байгалийн гаралтай 100% органик вакс",
+      "categoryId": 118416,
+      "categoryName": "Лаа",
+      "rootCategoryId": 118416,
+      "rootCategoryName": "Лаа",
+      "categoryIds": [
+        118416,
+        118418,
+        118420
+      ],
+      "rootCategoryIds": [
+        118416
+      ],
+      "collectionTag": "gift-set",
+      "occasionTags": [
+        "VIP / Хурим ба Ойн баяр"
+      ],
+      "giftWrapIncluded": true,
+      "options": [],
+      "featured": true,
+      "sku": "LW-503636"
+    },
+    {
+      "id": 503629,
+      "slug": "altan-savtai-laany-khos-tom-jijig-503629",
+      "name": "Алтан савтай Лааны хос том жижиг",
+      "price": 350000,
+      "salePrice": null,
+      "discountPercent": null,
+      "stock": 10,
+      "inStock": true,
+      "images": [
+        "https://cdn.zochil.shop/6162196f-fe96-49f2-8026-19ca2bf5f504.jpg",
+        "https://cdn.zochil.shop/483403ac-514f-4070-9f43-82ccff78dcd1.jpg"
+      ],
+      "shortDescription": "Орц найрлага: Байгалийн гаралтай 100% органик вакс",
+      "description": "Орц найрлага: Байгалийн гаралтай 100% органик вакс",
+      "categoryId": 118416,
+      "categoryName": "Лаа",
+      "rootCategoryId": 118416,
+      "rootCategoryName": "Лаа",
+      "categoryIds": [
+        118416,
+        118417,
+        118420,
+        192893
+      ],
+      "rootCategoryIds": [
+        118416,
+        192893
+      ],
+      "collectionTag": "gift-set",
+      "occasionTags": [
+        "VIP / Хурим ба Ойн баяр"
+      ],
+      "giftWrapIncluded": false,
+      "options": [],
+      "featured": true,
+      "sku": "LW-503629"
+    },
+    {
+      "id": 503602,
+      "slug": "tom-sagstai-laan-tsetsgiin-baglaa-503602",
+      "name": "Том сагстай лаан цэцгийн баглаа",
+      "price": 350000,
+      "salePrice": null,
+      "discountPercent": null,
+      "stock": 5,
+      "inStock": true,
+      "images": [
+        "https://cdn.zochil.shop/c138c14d-939d-4231-9c28-b86b000eb629.jpg"
+      ],
+      "shortDescription": "29 ширхэг лаан сарнай",
+      "description": "29 ширхэг лаан сарнай",
+      "categoryId": 118416,
+      "categoryName": "Лаа",
+      "rootCategoryId": 118416,
+      "rootCategoryName": "Лаа",
+      "categoryIds": [
+        118416,
+        192858,
+        118420
+      ],
+      "rootCategoryIds": [
+        118416
+      ],
+      "collectionTag": "candle-bouquet",
+      "occasionTags": [
+        "Бүсгүйд бэлэглэх",
+        "VIP / Хурим ба Ойн баяр"
+      ],
+      "giftWrapIncluded": true,
+      "options": [],
+      "featured": true,
+      "sku": "LW-503602"
+    },
+    {
+      "id": 503574,
+      "slug": "sagsgui-7n-ongiin-laan-tsetsgiin-baglaa-503574",
+      "name": "Сагсгүй 7н өнгийн лаан цэцгийн баглаа",
+      "price": 100000,
+      "salePrice": null,
+      "discountPercent": null,
+      "stock": 5,
+      "inStock": true,
+      "images": [
+        "https://cdn.zochil.shop/57f56d3e-8d04-4a30-bf35-37c57467b91d.jpg",
+        "https://cdn.zochil.shop/c08a82d3-a04d-4d17-b93a-8f6b2148fd95.jpg"
+      ],
+      "shortDescription": "",
+      "description": "",
+      "categoryId": 118416,
+      "categoryName": "Лаа",
+      "rootCategoryId": 118416,
+      "rootCategoryName": "Лаа",
+      "categoryIds": [
+        118416,
+        192858,
+        118420
+      ],
+      "rootCategoryIds": [
+        118416
+      ],
+      "collectionTag": "candle-bouquet",
+      "occasionTags": [
+        "Бүсгүйд бэлэглэх"
+      ],
+      "giftWrapIncluded": true,
+      "options": [],
+      "featured": true,
+      "sku": "LW-503574"
+    },
+    {
+      "id": 503572,
+      "slug": "altan-vaartai-laan-tsetsgiin-baglaa-503572",
+      "name": "Алтан ваартай лаан цэцгийн баглаа",
+      "price": 200000,
+      "salePrice": null,
+      "discountPercent": null,
+      "stock": 3,
+      "inStock": true,
+      "images": [
+        "https://cdn.zochil.shop/a3dba16e-4621-45a2-a364-537338398acf.jpg"
+      ],
+      "shortDescription": "17н ширхэг лаан сарнай",
+      "description": "17н ширхэг лаан сарнай",
+      "categoryId": 192858,
+      "categoryName": "Цэцгийн баглаа",
+      "rootCategoryId": 118416,
+      "rootCategoryName": "Лаа",
+      "categoryIds": [
+        192858,
+        118420
+      ],
+      "rootCategoryIds": [
+        118416
+      ],
+      "collectionTag": "candle-bouquet",
+      "occasionTags": [
+        "Бүсгүйд бэлэглэх",
+        "VIP / Хурим ба Ойн баяр"
+      ],
+      "giftWrapIncluded": false,
+      "options": [],
+      "featured": true,
+      "sku": "LW-503572"
+    },
+    {
+      "id": 396427,
+      "slug": "laany-bagts-396427",
+      "name": "Лааны багц",
+      "price": 450000,
+      "salePrice": null,
+      "discountPercent": null,
+      "stock": 1,
+      "inStock": true,
+      "images": [
+        "https://cdn.zochil.shop/50952777-15a9-4d68-9f4a-776384de89c2.jpg"
+      ],
+      "shortDescription": "Лааны сонголтоос шалтгаалж 450000-650000₮ болно. Лааны багц, лааны суурь, /лааны хэрэгсэл ороогүй/",
+      "description": "Лааны сонголтоос шалтгаалж 450000-650000₮ болно. Лааны багц, лааны суурь, /лааны хэрэгсэл ороогүй/",
+      "categoryId": 118418,
+      "categoryName": "Хэлбэртэй лаа",
+      "rootCategoryId": 118416,
+      "rootCategoryName": "Лаа",
+      "categoryIds": [
+        118418,
+        118420,
+        118419,
+        118591
+      ],
+      "rootCategoryIds": [
+        118416,
+        118591
+      ],
+      "collectionTag": "gift-set",
+      "occasionTags": [
+        "VIP / Хурим ба Ойн баяр"
+      ],
+      "giftWrapIncluded": true,
+      "options": [],
+      "featured": true,
+      "sku": "LW-396427"
+    },
+    {
+      "id": 1003346,
+      "slug": "shine-jil-mini-set-1003346",
+      "name": "Шинэ жил мини сет",
+      "price": 35000,
+      "salePrice": null,
+      "discountPercent": null,
+      "stock": 1,
+      "inStock": true,
+      "images": [
+        "https://cdn.zochil.shop/33d378d4-3b30-47aa-a8bc-df11e771bea4.jpg",
+        "https://cdn.zochil.shop/5ee322d6-d623-43f8-b913-ce0171634025.jpg",
+        "https://cdn.zochil.shop/50305ca7-588d-4f24-b0a0-8732cae4ce89.jpg"
+      ],
+      "shortDescription": "",
+      "description": "",
+      "categoryId": 118591,
+      "categoryName": "Багц",
+      "rootCategoryId": 118591,
+      "rootCategoryName": "Багц",
+      "categoryIds": [
+        118591,
+        118416
+      ],
+      "rootCategoryIds": [
+        118591,
+        118416
+      ],
+      "collectionTag": "gift-set",
+      "occasionTags": [
+        "Шинэ жил",
+        "Дурсгалын сувинер"
+      ],
+      "giftWrapIncluded": true,
+      "options": [],
+      "featured": false,
+      "sku": "LW-1003346"
+    },
+    {
+      "id": 1003345,
+      "slug": "tsagaan-laany-bagts-1003345",
+      "name": "Цагаан лааны багц",
+      "price": 450000,
+      "salePrice": null,
+      "discountPercent": null,
+      "stock": 1,
+      "inStock": true,
+      "images": [
+        "https://cdn.zochil.shop/0bf6a284-d874-4652-9b5f-1a32a3407b14.jpg"
+      ],
+      "shortDescription": "",
+      "description": "",
+      "categoryId": 118591,
+      "categoryName": "Багц",
+      "rootCategoryId": 118591,
+      "rootCategoryName": "Багц",
+      "categoryIds": [
+        118591,
+        118416
+      ],
+      "rootCategoryIds": [
+        118591,
+        118416
+      ],
+      "collectionTag": "gift-set",
+      "occasionTags": [
+        "VIP / Хурим ба Ойн баяр"
+      ],
+      "giftWrapIncluded": true,
+      "options": [],
+      "featured": true,
+      "sku": "LW-1003345"
+    },
+    {
+      "id": 992512,
+      "slug": "klassik-tsagaan-laany-bagts-992512",
+      "name": "Классик цагаан лааны багц",
+      "price": 400000,
+      "salePrice": null,
+      "discountPercent": null,
+      "stock": 1,
+      "inStock": true,
+      "images": [
+        "https://cdn.zochil.shop/d826f5d1-db90-4f48-8875-98b66185022a.jpg",
+        "https://cdn.zochil.shop/9d408909-85fc-4cec-b657-8ddcd1a9a075.jpg",
+        "https://cdn.zochil.shop/ba4b6b7b-84c9-4612-9811-ed2cf12119e6.jpg"
+      ],
+      "shortDescription": "Органик цагаан 3 өөр жинтэй классик лаа\nТолин суурь 1\nӨндөр суурь 3\nЛааны хэрэгсэл ком ( лаа асаагч, унтраагч, гол тэгшлэгч, хайч)\nГоёмсог баглаа боодол",
+      "description": "Органик цагаан 3 өөр жинтэй классик лаа\nТолин суурь 1\nӨндөр суурь 3\nЛааны хэрэгсэл ком ( лаа асаагч, унтраагч, гол тэгшлэгч, хайч)\nГоёмсог баглаа боодол",
+      "categoryId": 118591,
+      "categoryName": "Багц",
+      "rootCategoryId": 118591,
+      "rootCategoryName": "Багц",
+      "categoryIds": [
+        118591,
+        118416
+      ],
+      "rootCategoryIds": [
+        118591,
+        118416
+      ],
+      "collectionTag": "gift-set",
+      "occasionTags": [
+        "VIP / Хурим ба Ойн баяр"
+      ],
+      "giftWrapIncluded": true,
+      "options": [],
+      "featured": true,
+      "sku": "LW-992512"
+    },
+    {
+      "id": 992510,
+      "slug": "klassik-ongot-laany-bagts-992510",
+      "name": "Классик өнгөт лааны багц",
+      "price": 350000,
+      "salePrice": null,
+      "discountPercent": null,
+      "stock": 1,
+      "inStock": true,
+      "images": [
+        "https://cdn.zochil.shop/c4a0e776-df8e-4460-934b-9d88667319a8.jpg"
+      ],
+      "shortDescription": "Классик өнгөт лааны багц\nОрганик классик загвар лаа 3 өнгө\nТолин суурь 1 ш\nӨндөр суурь 3 ш\nЛаа асаах, унтраах, гол тэгшлэх, хайчлах хэрэгсэл",
+      "description": "Классик өнгөт лааны багц\nОрганик классик загвар лаа 3 өнгө\nТолин суурь 1 ш\nӨндөр суурь 3 ш\nЛаа асаах, унтраах, гол тэгшлэх, хайчлах хэрэгсэл",
+      "categoryId": 118591,
+      "categoryName": "Багц",
+      "rootCategoryId": 118591,
+      "rootCategoryName": "Багц",
+      "categoryIds": [
+        118591,
+        118416
+      ],
+      "rootCategoryIds": [
+        118591,
+        118416
+      ],
+      "collectionTag": "gift-set",
+      "occasionTags": [
+        "VIP / Хурим ба Ойн баяр"
+      ],
+      "giftWrapIncluded": true,
+      "options": [],
+      "featured": true,
+      "sku": "LW-992510"
+    },
+    {
+      "id": 990116,
+      "slug": "torson-odor-bolon-bayaryn-davkhar-990116",
+      "name": "Төрсөн өдөр болон баярын давхар",
+      "price": 320000,
+      "salePrice": null,
+      "discountPercent": null,
+      "stock": 1,
+      "inStock": true,
+      "images": [
+        "https://cdn.zochil.shop/6da318e5-cf65-4f13-b93b-af51dd1d7fb5.jpg"
+      ],
+      "shortDescription": "Энэхүү давхар бэлэгт:\n алжаал тайлах багц, дугуй цагаан ваарт цэцгэн лаа, Эйнжелэн лаа, Үнэртэй усны зөөврийн сав, бэлгийн гоёмсог хайрцаг, тор багтдаг",
+      "description": "Энэхүү давхар бэлэгт:\n алжаал тайлах багц, дугуй цагаан ваарт цэцгэн лаа, Эйнжелэн лаа, Үнэртэй усны зөөврийн сав, бэлгийн гоёмсог хайрцаг, тор багтдаг",
+      "categoryId": 118416,
+      "categoryName": "Лаа",
+      "rootCategoryId": 118416,
+      "rootCategoryName": "Лаа",
+      "categoryIds": [
+        118416
+      ],
+      "rootCategoryIds": [
+        118416
+      ],
+      "collectionTag": "gift-set",
+      "occasionTags": [
+        "Төрсөн өдөр",
+        "VIP / Хурим ба Ойн баяр"
+      ],
+      "giftWrapIncluded": true,
+      "options": [],
+      "featured": true,
+      "sku": "LW-990116"
+    },
+    {
+      "id": 990115,
+      "slug": "uzemjit-laany-bagts-990115",
+      "name": "Үзэмжит лааны багц",
+      "price": 110000,
+      "salePrice": null,
+      "discountPercent": null,
+      "stock": 1,
+      "inStock": true,
+      "images": [
+        "https://cdn.zochil.shop/41afeef9-b530-41d5-b9be-228847e1cc8a.jpg"
+      ],
+      "shortDescription": "Үзэмжит лаан декор,\nУрт удаан хугацааны хэрэглээ",
+      "description": "Үзэмжит лаан декор,\nУрт удаан хугацааны хэрэглээ",
+      "categoryId": 118591,
+      "categoryName": "Багц",
+      "rootCategoryId": 118591,
+      "rootCategoryName": "Багц",
+      "categoryIds": [
+        118591,
+        118416
+      ],
+      "rootCategoryIds": [
+        118591,
+        118416
+      ],
+      "collectionTag": "gift-set",
+      "occasionTags": [
+        "Гэр бүл ба Гэр чимэглэл"
+      ],
+      "giftWrapIncluded": true,
+      "options": [],
+      "featured": true,
+      "sku": "LW-990115"
+    },
+    {
+      "id": 990114,
+      "slug": "tsagaan-laany-tansag-bagts-990114",
+      "name": "Цагаан лааны тансаг багц",
+      "price": 450000,
+      "salePrice": null,
+      "discountPercent": null,
+      "stock": 1,
+      "inStock": true,
+      "images": [
+        "https://cdn.zochil.shop/8a8374c5-64d1-4fd1-88e3-d0308273d57a.jpg",
+        "https://cdn.zochil.shop/5d7863ed-aff6-42f8-9ea9-b5768e2a5d4d.jpg"
+      ],
+      "shortDescription": "Цагаан лааны тансаг багц\nЧамин декор\nУрт удаан хугацааны хэрэглээ",
+      "description": "Цагаан лааны тансаг багц\nЧамин декор\nУрт удаан хугацааны хэрэглээ",
+      "categoryId": 118591,
+      "categoryName": "Багц",
+      "rootCategoryId": 118591,
+      "rootCategoryName": "Багц",
+      "categoryIds": [
+        118591,
+        118416
+      ],
+      "rootCategoryIds": [
+        118591,
+        118416
+      ],
+      "collectionTag": "gift-set",
+      "occasionTags": [
+        "VIP / Хурим ба Ойн баяр"
+      ],
+      "giftWrapIncluded": true,
+      "options": [],
+      "featured": true,
+      "sku": "LW-990114"
+    },
+    {
+      "id": 990113,
+      "slug": "busgui-bagts-990113",
+      "name": "Бүсгүй багц",
+      "price": 55000,
+      "salePrice": 45000,
+      "discountPercent": 18,
+      "stock": 1,
+      "inStock": true,
+      "images": [
+        "https://cdn.zochil.shop/9f537a7a-d9b2-4963-9808-8789fcf40dd8.jpg"
+      ],
+      "shortDescription": "Бүсгүй органик лаа, декор\nЭрвээхэй үнэртэй ус,\nСарнай лаан цэцэг",
+      "description": "Бүсгүй органик лаа, декор\nЭрвээхэй үнэртэй ус,\nСарнай лаан цэцэг",
+      "categoryId": 118591,
+      "categoryName": "Багц",
+      "rootCategoryId": 118591,
+      "rootCategoryName": "Багц",
+      "categoryIds": [
+        118591,
+        118416
+      ],
+      "rootCategoryIds": [
+        118591,
+        118416
+      ],
+      "collectionTag": "gift-set",
+      "occasionTags": [
+        "Бүсгүйд бэлэглэх"
+      ],
+      "giftWrapIncluded": true,
+      "options": [],
+      "featured": true,
+      "sku": "LW-990113"
+    },
+    {
+      "id": 990112,
+      "slug": "cherri-bolon-tsetsgiin-bagts-990112",
+      "name": "Черри болон цэцгийн багц",
+      "price": 65000,
+      "salePrice": null,
+      "discountPercent": null,
+      "stock": 1,
+      "inStock": true,
+      "images": [
+        "https://cdn.zochil.shop/2fe7feb7-db72-458f-85f7-10587e9a1ebc.jpg",
+        "https://cdn.zochil.shop/6e9913ae-ef8a-4e7a-ad2f-84526869e054.jpg"
+      ],
+      "shortDescription": "Черри Цүнхний зүүлт, цагаан ваар бүхий 3 цэцгийн баглаа",
+      "description": "Черри Цүнхний зүүлт, цагаан ваар бүхий 3 цэцгийн баглаа",
+      "categoryId": 118591,
+      "categoryName": "Багц",
+      "rootCategoryId": 118591,
+      "rootCategoryName": "Багц",
+      "categoryIds": [
+        118591,
+        118416
+      ],
+      "rootCategoryIds": [
+        118591,
+        118416
+      ],
+      "collectionTag": "gift-set",
+      "occasionTags": [
+        "Бүсгүйд бэлэглэх"
+      ],
+      "giftWrapIncluded": true,
+      "options": [],
+      "featured": false,
+      "sku": "LW-990112"
+    },
+    {
+      "id": 990111,
+      "slug": "vanny-set-990111",
+      "name": "Ванны сет",
+      "price": 110000,
+      "salePrice": null,
+      "discountPercent": null,
+      "stock": 1,
+      "inStock": true,
+      "images": [
+        "https://cdn.zochil.shop/f75fc190-2aba-48e7-a99f-26dcb3f3315f.jpg",
+        "https://cdn.zochil.shop/f0a303ae-f1f2-461d-91f9-e34cc99eb57c.jpg"
+      ],
+      "shortDescription": "Ванны сарнай,\nВанны давс,\nВанны бөмбөлөг багц нь булчин чангаралыг арилгаж, биеэс хорт бодисыг ялгаруулан гаргаж, тайвшруулах, арьсыг уян зөөлөн болгон,биеийн алжаалыг тайлах органик багц юм.",
+      "description": "Ванны сарнай,\nВанны давс,\nВанны бөмбөлөг багц нь булчин чангаралыг арилгаж, биеэс хорт бодисыг ялгаруулан гаргаж, тайвшруулах, арьсыг уян зөөлөн болгон,биеийн алжаалыг тайлах органик багц юм.",
+      "categoryId": 118575,
+      "categoryName": "Ванны бөмбөлөг, давс",
+      "rootCategoryId": 118575,
+      "rootCategoryName": "Ванны бөмбөлөг, давс",
+      "categoryIds": [
+        118575,
+        118591
+      ],
+      "rootCategoryIds": [
+        118575,
+        118591
+      ],
+      "collectionTag": "bath-soap",
+      "occasionTags": [
+        "Амралт ба Спа"
+      ],
+      "giftWrapIncluded": true,
+      "options": [],
+      "featured": true,
+      "sku": "LW-990111"
+    },
+    {
+      "id": 503639,
+      "slug": "bambaruush-savan-503639",
+      "name": "Бамбарууш саван",
+      "price": 2500,
+      "salePrice": null,
+      "discountPercent": null,
+      "stock": 5000,
+      "inStock": true,
+      "images": [
+        "https://cdn.zochil.shop/c56c24f1-8004-495f-87f7-1c61b41e0c06.jpg",
+        "https://cdn.zochil.shop/94c77cb2-e8ef-407a-91b3-2ecaea290b38.jpg",
+        "https://cdn.zochil.shop/2799d71b-ca47-421e-83e2-7393b6d6e599.jpg"
+      ],
+      "shortDescription": "Байгалийн гаралтай 100% органик саван",
+      "description": "Байгалийн гаралтай 100% органик саван",
+      "categoryId": 118577,
+      "categoryName": "Саван",
+      "rootCategoryId": 118577,
+      "rootCategoryName": "Саван",
+      "categoryIds": [
+        118577
+      ],
+      "rootCategoryIds": [
+        118577
+      ],
+      "collectionTag": "bath-soap",
+      "occasionTags": [
+        "Дурсгалын сувинер",
+        "Амралт ба Спа"
+      ],
+      "giftWrapIncluded": false,
+      "options": [],
+      "featured": false,
+      "sku": "LW-503639"
+    },
+    {
+      "id": 503637,
+      "slug": "jijig-sagstai-laan-tsetsgiin-bagts-503637",
+      "name": "Жижиг сагстай Лаан цэцгийн багц",
+      "price": 200000,
+      "salePrice": null,
+      "discountPercent": null,
+      "stock": 5,
+      "inStock": true,
+      "images": [
+        "https://cdn.zochil.shop/903e5db3-97ca-4f47-bee2-d11e34804572.jpg"
+      ],
+      "shortDescription": "Орц найрлага: Байгалийн гаралтай 100% органик вакс",
+      "description": "Орц найрлага: Байгалийн гаралтай 100% органик вакс",
+      "categoryId": 118416,
+      "categoryName": "Лаа",
+      "rootCategoryId": 118416,
+      "rootCategoryName": "Лаа",
+      "categoryIds": [
+        118416,
+        192858,
+        118420
+      ],
+      "rootCategoryIds": [
+        118416
+      ],
+      "collectionTag": "candle-bouquet",
+      "occasionTags": [
+        "Бүсгүйд бэлэглэх",
+        "VIP / Хурим ба Ойн баяр"
+      ],
+      "giftWrapIncluded": true,
+      "options": [],
+      "featured": true,
+      "sku": "LW-503637"
+    },
+    {
+      "id": 503635,
+      "slug": "morin-toiruulga-dekor-503635",
+      "name": "Морин тойруулга декор",
+      "price": 15000,
+      "salePrice": null,
+      "discountPercent": null,
+      "stock": 10,
+      "inStock": true,
+      "images": [
+        "https://cdn.zochil.shop/70798a14-25f7-47c3-bf64-7f93cf05c0e3.jpg",
+        "https://cdn.zochil.shop/429d6e08-c317-4ccf-9a93-8f047923954a.jpg"
+      ],
+      "shortDescription": "Зурган дээрхи ууттай дагалдана. Өнгө сонголтоор: боронз, гуулин Зориулалт:  Гоёл чимэглэлийн сав мөн Лааны саваар ашиглана",
+      "description": "Гипсэн урлал",
+      "categoryId": 192893,
+      "categoryName": "Декор сувинер",
+      "rootCategoryId": 192893,
+      "rootCategoryName": "Декор сувинер",
+      "categoryIds": [
+        192893
+      ],
+      "rootCategoryIds": [
+        192893
+      ],
+      "collectionTag": "decor-souvenir",
+      "occasionTags": [
+        "Дурсгалын сувинер"
+      ],
+      "giftWrapIncluded": true,
+      "options": [],
+      "featured": false,
+      "sku": "LW-503635"
+    },
+    {
+      "id": 503632,
+      "slug": "vaartai-laan-tsetsgiin-baglaa-503632",
+      "name": "Ваартай лаан цэцгийн баглаа",
+      "price": 65000,
+      "salePrice": null,
+      "discountPercent": null,
+      "stock": 5,
+      "inStock": true,
+      "images": [
+        "https://cdn.zochil.shop/d85017b0-a547-469d-9468-ad5648d7f497.jpg"
+      ],
+      "shortDescription": "Орц найрлага: Байгалийн гаралтай 100% органик вакс",
+      "description": "Орц найрлага: Байгалийн гаралтай 100% органик вакс",
+      "categoryId": 118416,
+      "categoryName": "Лаа",
+      "rootCategoryId": 118416,
+      "rootCategoryName": "Лаа",
+      "categoryIds": [
+        118416,
+        192858,
+        118420
+      ],
+      "rootCategoryIds": [
+        118416
+      ],
+      "collectionTag": "candle-bouquet",
+      "occasionTags": [
+        "Бүсгүйд бэлэглэх"
+      ],
+      "giftWrapIncluded": false,
+      "options": [],
+      "featured": false,
+      "sku": "LW-503632"
+    },
+    {
+      "id": 503624,
+      "slug": "bambaruushan-dekor-503624",
+      "name": "Бамбаруушан декор",
+      "price": 15000,
+      "salePrice": null,
+      "discountPercent": null,
+      "stock": 6,
+      "inStock": true,
+      "images": [
+        "https://cdn.zochil.shop/1fdaec9a-440a-4cf2-aadf-99fae3301cfc.jpg"
+      ],
+      "shortDescription": "Гипсэн урлал",
+      "description": "Гипсэн урлал",
+      "categoryId": 192893,
+      "categoryName": "Декор сувинер",
+      "rootCategoryId": 192893,
+      "rootCategoryName": "Декор сувинер",
+      "categoryIds": [
+        192893
+      ],
+      "rootCategoryIds": [
+        192893
+      ],
+      "collectionTag": "decor-souvenir",
+      "occasionTags": [
+        "Дурсгалын сувинер"
+      ],
+      "giftWrapIncluded": false,
+      "options": [],
+      "featured": false,
+      "sku": "LW-503624"
+    },
+    {
+      "id": 503621,
+      "slug": "laany-kheregseliin-bagts-laany-asaaguur-untraagch-gol-tegshl-503621",
+      "name": "Лааны хэрэгсэлийн багц /лааны асаагуур, унтраагч, гол тэгшлэгч, гол богиносгогч хайч/",
+      "price": 75000,
+      "salePrice": null,
+      "discountPercent": null,
+      "stock": 30,
+      "inStock": true,
+      "images": [
+        "https://cdn.zochil.shop/671c9c82-b531-4c9b-b612-aa35e2ef6e85.jpg"
+      ],
+      "shortDescription": "",
+      "description": "",
+      "categoryId": 118416,
+      "categoryName": "Лаа",
+      "rootCategoryId": 118416,
+      "rootCategoryName": "Лаа",
+      "categoryIds": [
+        118416,
+        118420,
+        118419
+      ],
+      "rootCategoryIds": [
+        118416
+      ],
+      "collectionTag": "gift-set",
+      "occasionTags": [
+        "Гэр бүл ба Гэр чимэглэл"
+      ],
+      "giftWrapIncluded": true,
+      "options": [],
+      "featured": false,
+      "sku": "LW-503621"
+    },
+    {
+      "id": 503620,
+      "slug": "bombologtei-vaaran-dekor-503620",
+      "name": "Бөмбөлөгтэй вааран декор",
+      "price": 40000,
+      "salePrice": null,
+      "discountPercent": null,
+      "stock": 5,
+      "inStock": true,
+      "images": [
+        "https://cdn.zochil.shop/76b657fd-0594-4fba-bbba-71fbb8f5d92b.jpg",
+        "https://cdn.zochil.shop/0fe51cd4-82ad-475b-8f20-cc7af8b928a2.jpg"
+      ],
+      "shortDescription": "Гипсэн урлал",
+      "description": "Гипсэн урлал",
+      "categoryId": 192893,
+      "categoryName": "Декор сувинер",
+      "rootCategoryId": 192893,
+      "rootCategoryName": "Декор сувинер",
+      "categoryIds": [
+        192893
+      ],
+      "rootCategoryIds": [
+        192893
+      ],
+      "collectionTag": "decor-souvenir",
+      "occasionTags": [
+        "Дурсгалын сувинер"
+      ],
+      "giftWrapIncluded": false,
+      "options": [],
+      "featured": false,
+      "sku": "LW-503620"
+    },
+    {
+      "id": 503619,
+      "slug": "laatai-eemeg-bogjnii-sav-bukhii-dekoryn-bagts-503619",
+      "name": "Лаатай, ээмэг бөгжний сав бүхий декорын багц",
+      "price": 100000,
+      "salePrice": null,
+      "discountPercent": null,
+      "stock": 5,
+      "inStock": true,
+      "images": [
+        "https://cdn.zochil.shop/93cf3085-38ee-4e2d-a13e-bf1a0321cb8b.jpg"
+      ],
+      "shortDescription": "Гипсэн урлал Орц найрлага: Байгалийн гаралтай 100% органик вакс",
+      "description": "Гипсэн урлал Орц найрлага: Байгалийн гаралтай 100% органик вакс",
+      "categoryId": 192893,
+      "categoryName": "Декор сувинер",
+      "rootCategoryId": 192893,
+      "rootCategoryName": "Декор сувинер",
+      "categoryIds": [
+        192893,
+        118416,
+        118418,
+        118417,
+        118420
+      ],
+      "rootCategoryIds": [
+        192893,
+        118416
+      ],
+      "collectionTag": "decor-souvenir",
+      "occasionTags": [
+        "Дурсгалын сувинер"
+      ],
+      "giftWrapIncluded": true,
+      "options": [],
+      "featured": true,
+      "sku": "LW-503619"
+    },
+    {
+      "id": 503618,
+      "slug": "laatai-nogoon-dekor-khoslol-503618",
+      "name": "Лаатай ногоон декор хослол",
+      "price": 40000,
+      "salePrice": null,
+      "discountPercent": null,
+      "stock": 5,
+      "inStock": true,
+      "images": [
+        "https://cdn.zochil.shop/9607dcdb-6017-451a-855d-ad26d08786ee.jpg"
+      ],
+      "shortDescription": "Гипсэн урлал Орц найрлага: Байгалийн гаралтай 100% органик вакс",
+      "description": "Гипсэн урлал Орц найрлага: Байгалийн гаралтай 100% органик вакс",
+      "categoryId": 192893,
+      "categoryName": "Декор сувинер",
+      "rootCategoryId": 192893,
+      "rootCategoryName": "Декор сувинер",
+      "categoryIds": [
+        192893,
+        118416,
+        118417,
+        118420
+      ],
+      "rootCategoryIds": [
+        192893,
+        118416
+      ],
+      "collectionTag": "decor-souvenir",
+      "occasionTags": [
+        "Дурсгалын сувинер"
+      ],
+      "giftWrapIncluded": false,
+      "options": [],
+      "featured": false,
+      "sku": "LW-503618"
+    },
+    {
+      "id": 503616,
+      "slug": "bumban-dekor-503616",
+      "name": "Бумбан декор",
+      "price": 15000,
+      "salePrice": null,
+      "discountPercent": null,
+      "stock": 10,
+      "inStock": true,
+      "images": [
+        "https://cdn.zochil.shop/21d09a32-7849-4a0f-a524-be54e80f15bc.jpg"
+      ],
+      "shortDescription": "Өнгө сонголтоор Зориулалт: Ээмэг бөгжний сав, Лааны сав хийж болох",
+      "description": "Гипсэн урлал",
+      "categoryId": 192893,
+      "categoryName": "Декор сувинер",
+      "rootCategoryId": 192893,
+      "rootCategoryName": "Декор сувинер",
+      "categoryIds": [
+        192893
+      ],
+      "rootCategoryIds": [
+        192893
+      ],
+      "collectionTag": "decor-souvenir",
+      "occasionTags": [
+        "Дурсгалын сувинер"
+      ],
+      "giftWrapIncluded": false,
+      "options": [],
+      "featured": false,
+      "sku": "LW-503616"
+    },
+    {
+      "id": 503615,
+      "slug": "khyasaan-dekor-503615",
+      "name": "Хясаан декор",
+      "price": 5000,
+      "salePrice": null,
+      "discountPercent": null,
+      "stock": 10,
+      "inStock": true,
+      "images": [
+        "https://cdn.zochil.shop/fb1c3546-786a-4e55-a766-b86de1a7ac65.jpg"
+      ],
+      "shortDescription": "Өнгө сонголтоор Зориулалт: Гоёл чимэглэл тавих",
+      "description": "Гипсэн урлал",
+      "categoryId": 192893,
+      "categoryName": "Декор сувинер",
+      "rootCategoryId": 192893,
+      "rootCategoryName": "Декор сувинер",
+      "categoryIds": [
+        192893
+      ],
+      "rootCategoryIds": [
+        192893
+      ],
+      "collectionTag": "decor-souvenir",
+      "occasionTags": [
+        "Дурсгалын сувинер"
+      ],
+      "giftWrapIncluded": false,
+      "options": [],
+      "featured": false,
+      "sku": "LW-503615"
+    },
+    {
+      "id": 503612,
+      "slug": "bumban-savtai-laa-503612",
+      "name": "Бумбан савтай лаа",
+      "price": 25000,
+      "salePrice": null,
+      "discountPercent": null,
+      "stock": 5,
+      "inStock": true,
+      "images": [
+        "https://cdn.zochil.shop/621fd841-cc9e-473a-aaef-3ccea44ad1f4.jpg"
+      ],
+      "shortDescription": "Бумбан савтай органик лаа нь асааж хэрэглэж дууссаны дараа савыг нь ашиглах боломжтой.",
+      "description": "Орц найрлага: Байгалийн гаралтай 100% органик вакс",
+      "categoryId": 118416,
+      "categoryName": "Лаа",
+      "rootCategoryId": 118416,
+      "rootCategoryName": "Лаа",
+      "categoryIds": [
+        118416,
+        118420,
+        118417
+      ],
+      "rootCategoryIds": [
+        118416
+      ],
+      "collectionTag": "sculptural-candle",
+      "occasionTags": [
+        "Дурсгалын сувинер"
+      ],
+      "giftWrapIncluded": false,
+      "options": [],
+      "featured": false,
+      "sku": "LW-503612"
+    },
+    {
+      "id": 503611,
+      "slug": "tsetsegtei-bombortsgon-laa-503611",
+      "name": "Цэцэгтэй бөмбөрцгөн лаа",
+      "price": 35000,
+      "salePrice": null,
+      "discountPercent": null,
+      "stock": 5,
+      "inStock": true,
+      "images": [
+        "https://cdn.zochil.shop/18f9a603-a612-40b2-8d1b-db0d98b2ca96.jpg"
+      ],
+      "shortDescription": "Орц найрлага: Байгалийн гаралтай органик вакс",
+      "description": "Орц найрлага: Байгалийн гаралтай органик вакс",
+      "categoryId": 118416,
+      "categoryName": "Лаа",
+      "rootCategoryId": 118416,
+      "rootCategoryName": "Лаа",
+      "categoryIds": [
+        118416,
+        118420,
+        118418
+      ],
+      "rootCategoryIds": [
+        118416
+      ],
+      "collectionTag": "sculptural-candle",
+      "occasionTags": [
+        "Дурсгалын сувинер"
+      ],
+      "giftWrapIncluded": false,
+      "options": [],
+      "featured": false,
+      "sku": "LW-503611"
+    },
+    {
+      "id": 503610,
+      "slug": "3n-ongiin-sarnain-laany-bagts-503610",
+      "name": "3н өнгийн сарнайн лааны багц",
+      "price": 30000,
+      "salePrice": null,
+      "discountPercent": null,
+      "stock": 20,
+      "inStock": true,
+      "images": [
+        "https://cdn.zochil.shop/68faedd5-d2fe-4c08-aaee-e0e2d0d85079.jpg"
+      ],
+      "shortDescription": "3н өнгийг сонгож авах боломжтой",
+      "description": "Орц найрлага: Байгалийн гаралтай органик вакс",
+      "categoryId": 118416,
+      "categoryName": "Лаа",
+      "rootCategoryId": 118416,
+      "rootCategoryName": "Лаа",
+      "categoryIds": [
+        118416,
+        118420,
+        118418
+      ],
+      "rootCategoryIds": [
+        118416
+      ],
+      "collectionTag": "gift-set",
+      "occasionTags": [
+        "Бүсгүйд бэлэглэх",
+        "Дурсгалын сувинер"
+      ],
+      "giftWrapIncluded": true,
+      "options": [],
+      "featured": false,
+      "sku": "LW-503610"
+    },
+    {
+      "id": 503605,
+      "slug": "ulaan-vaartai-laan-tsetsgiin-baglaa-503605",
+      "name": "Улаан ваартай лаан цэцгийн баглаа",
+      "price": 155000,
+      "salePrice": null,
+      "discountPercent": null,
+      "stock": 5,
+      "inStock": true,
+      "images": [
+        "https://cdn.zochil.shop/9cbf3352-438e-437b-be7b-e059d5e3e2ae.jpg"
+      ],
+      "shortDescription": "5 ширхэг лаан сарнай",
+      "description": "5 ширхэг лаан сарнай",
+      "categoryId": 118416,
+      "categoryName": "Лаа",
+      "rootCategoryId": 118416,
+      "rootCategoryName": "Лаа",
+      "categoryIds": [
+        118416,
+        192858,
+        118420
+      ],
+      "rootCategoryIds": [
+        118416
+      ],
+      "collectionTag": "candle-bouquet",
+      "occasionTags": [
+        "Бүсгүйд бэлэглэх"
+      ],
+      "giftWrapIncluded": false,
+      "options": [],
+      "featured": true,
+      "sku": "LW-503605"
+    },
+    {
+      "id": 503604,
+      "slug": "shar-shuvuun-savtai-laa-503604",
+      "name": "Шар шувуун савтай лаа",
+      "price": 20000,
+      "salePrice": null,
+      "discountPercent": null,
+      "stock": 19,
+      "inStock": true,
+      "images": [
+        "https://cdn.zochil.shop/06e85776-361c-41c7-aa1f-e388798e688e.jpg"
+      ],
+      "shortDescription": "",
+      "description": "",
+      "categoryId": 118416,
+      "categoryName": "Лаа",
+      "rootCategoryId": 118416,
+      "rootCategoryName": "Лаа",
+      "categoryIds": [
+        118416,
+        118420,
+        118417
+      ],
+      "rootCategoryIds": [
+        118416
+      ],
+      "collectionTag": "sculptural-candle",
+      "occasionTags": [
+        "Дурсгалын сувинер"
+      ],
+      "giftWrapIncluded": false,
+      "options": [],
+      "featured": false,
+      "sku": "LW-503604"
+    },
+    {
+      "id": 503575,
+      "slug": "savtai-laa-tsetsgen-chimegleltei-503575",
+      "name": "Савтай лаа цэцгэн чимэглэлтэй",
+      "price": 75000,
+      "salePrice": null,
+      "discountPercent": null,
+      "stock": 5,
+      "inStock": true,
+      "images": [
+        "https://cdn.zochil.shop/c250afb9-0b7d-4698-9a3b-46114150fd36.jpg",
+        "https://cdn.zochil.shop/c3b0bb15-8305-4018-b925-014a9a633ee3.jpg"
+      ],
+      "shortDescription": "",
+      "description": "",
+      "categoryId": 118416,
+      "categoryName": "Лаа",
+      "rootCategoryId": 118416,
+      "rootCategoryName": "Лаа",
+      "categoryIds": [
+        118416,
+        118420,
+        118417
+      ],
+      "rootCategoryIds": [
+        118416
+      ],
+      "collectionTag": "sculptural-candle",
+      "occasionTags": [
+        "Бүсгүйд бэлэглэх"
+      ],
+      "giftWrapIncluded": false,
+      "options": [],
+      "featured": false,
+      "sku": "LW-503575"
+    },
+    {
+      "id": 503573,
+      "slug": "dund-sagstai-laan-tsetsgiin-baglaa-bambaruushtai-503573",
+      "name": "Дунд сагстай лаан цэцгийн баглаа /бамбарууштай/",
+      "price": 250000,
+      "salePrice": null,
+      "discountPercent": null,
+      "stock": 5,
+      "inStock": true,
+      "images": [
+        "https://cdn.zochil.shop/2c0865dc-6520-4cc2-a94f-98609915464c.jpg"
+      ],
+      "shortDescription": "",
+      "description": "",
+      "categoryId": 192858,
+      "categoryName": "Цэцгийн баглаа",
+      "rootCategoryId": 118416,
+      "rootCategoryName": "Лаа",
+      "categoryIds": [
+        192858,
+        118420
+      ],
+      "rootCategoryIds": [
+        118416
+      ],
+      "collectionTag": "candle-bouquet",
+      "occasionTags": [
+        "Бүсгүйд бэлэглэх",
+        "VIP / Хурим ба Ойн баяр"
+      ],
+      "giftWrapIncluded": true,
+      "options": [],
+      "featured": true,
+      "sku": "LW-503573"
+    },
+    {
+      "id": 503570,
+      "slug": "tom-sagstai-laan-tsetsgiin-baglaa-503570",
+      "name": "Том сагстай лаан цэцгийн баглаа",
+      "price": 450000,
+      "salePrice": null,
+      "discountPercent": null,
+      "stock": 5,
+      "inStock": true,
+      "images": [
+        "https://cdn.zochil.shop/90b2a48c-18d4-4902-ba3a-a4a08febcfa1.jpg"
+      ],
+      "shortDescription": "41 ширхэг лаан сарнайн багц",
+      "description": "41 ширхэг лаан сарнайн багц",
+      "categoryId": 118416,
+      "categoryName": "Лаа",
+      "rootCategoryId": 118416,
+      "rootCategoryName": "Лаа",
+      "categoryIds": [
+        118416,
+        118420,
+        192858
+      ],
+      "rootCategoryIds": [
+        118416
+      ],
+      "collectionTag": "candle-bouquet",
+      "occasionTags": [
+        "Бүсгүйд бэлэглэх",
+        "VIP / Хурим ба Ойн баяр"
+      ],
+      "giftWrapIncluded": true,
+      "options": [],
+      "featured": true,
+      "sku": "LW-503570"
+    },
+    {
+      "id": 351261,
+      "slug": "davsan-budda-351261",
+      "name": "Давсан будда",
+      "price": 25000,
+      "salePrice": null,
+      "discountPercent": null,
+      "stock": 20,
+      "inStock": true,
+      "images": [
+        "https://cdn.zochil.shop/5f25e2e3-e9aa-44c9-8269-96a0c9ec6f49.jpg",
+        "https://cdn.zochil.shop/229cfb2e-9eb6-4b41-8da4-0c820bc94161.jpg"
+      ],
+      "shortDescription": "Давс нь байгальд ээлтэйгээс гадна орчны сөрөг энергийг цэвэрлэдэг.",
+      "description": "Давс нь байгальд ээлтэйгээс гадна орчны сөрөг энергийг цэвэрлэдэг.",
+      "categoryId": 192893,
+      "categoryName": "Декор сувинер",
+      "rootCategoryId": 192893,
+      "rootCategoryName": "Декор сувинер",
+      "categoryIds": [
+        192893,
+        118575
+      ],
+      "rootCategoryIds": [
+        192893,
+        118575
+      ],
+      "collectionTag": "decor-souvenir",
+      "occasionTags": [
+        "Энерги ба Аз жаргал",
+        "Дурсгалын сувинер"
+      ],
+      "giftWrapIncluded": false,
+      "options": [],
+      "featured": false,
+      "sku": "LW-351261"
+    },
+    {
+      "id": 351253,
+      "slug": "energiin-8-ongiin-laa-351253",
+      "name": "Энергийн 8 өнгийн лаа",
+      "price": 80000,
+      "salePrice": null,
+      "discountPercent": null,
+      "stock": 9,
+      "inStock": true,
+      "images": [
+        "https://cdn.zochil.shop/c8b23cc2-3893-40d8-80b4-f831be43f007.jpg",
+        "https://cdn.zochil.shop/e0483bda-9ecb-4f1d-824c-e352f31ee2a3.jpg",
+        "https://cdn.zochil.shop/57541411-0289-4e94-a2e2-75a3681f0ad0.jpg",
+        "https://cdn.zochil.shop/d0e10004-8cb4-40c4-afb2-5e755c653b77.jpg"
+      ],
+      "shortDescription": "Бэлгийн хайрцагтай",
+      "description": "Лааны өнгө болон хүрдний учир\n Титэм буюу орой их амгалангийн хүрд - Нил Ягаан / Гоо үзэсгэлэн, бүтээлч байдал, танин мэдэх, хүний мэдрэмжийг сайжруулдаг, урам зоригийг тэтгэнэ, оюун ухааныг сайжруулахаас гадна төвлөрөл өөрийнхөө бие даасан чадварыг үндэслэн шийдвэр гаргахад тустай /\nГүн хөх - Билгийн мэлмийн хүрд / Зөн билэг, далд ур чадвар, төсөөлөл, алсын хараатай холбоотой/\nЦэнхэр - Хоолойн хүрд /Цэнхэр өнгийн лаа нь ажлын бүтээмж сайжруулж, карьерт нөлөөлж, тушаал дэвших, нийгэмд эзлэх байр суурийг сайжруулахад туслахаас гадна хүний, ярих өөртөө итгэх итгэлийг нэмэгдүүлнэ. /\nНогоон - Зүрхэн хүрд /Ногоон өнгийн лаа нь мөнгө, санхүүтэй холбоотой энергийг дууддаг, хайрлах, энэрэх энергийг идэвхжүүлнэ. Зүрхэн хүрдний энергийг тэтгэж, гэр бүлийн халуун дулаан амьсгалыг нэмэхээс гадна бүтэлгүй хайраас болсон сэтгэлийн шарх, хайранд азгүй байх зэргийг нөхөж, заяаны ханийг зөв сонгоход, хань нөхөдтэйгээ эвтэй найртай байхын билэгдэл болдог./\nШар - Наран сүлжээ, амар амгаланг тэтгэгч хүрд /Шар өнгийн лаа нь амар амгалан, аз жаргал, энх тайвныг билэгддэг/\nУлбар шар - Амар амгаланг тэтгэгч хүрд /улбар шар өнгийн лаа нь мөнгө эд баялагийн хүрдийг энерги-ээр тэтгэж, мөнгөний урсгалыг сайжруулж, гарлагын үүдийг хааж, мөнгө эд баялагийг тогтооно. /\nУлаан - Суурь хүрд /Улаан өнгө нь хүч чадал, өөртөө итгэх итгэлийг идэвхжүүлнэ/",
+      "categoryId": 118420,
+      "categoryName": "Бүгд",
+      "rootCategoryId": 118416,
+      "rootCategoryName": "Лаа",
+      "categoryIds": [
+        118420,
+        118418,
+        118416
+      ],
+      "rootCategoryIds": [
+        118416
+      ],
+      "collectionTag": "sculptural-candle",
+      "occasionTags": [
+        "Энерги ба Аз жаргал"
+      ],
+      "giftWrapIncluded": true,
+      "options": [],
+      "featured": false,
+      "sku": "LW-351253"
+    },
+    {
+      "id": 327687,
+      "slug": "tsetsgen-shiltei-laa-327687",
+      "name": "Цэцгэн Шилтэй лаа",
+      "price": 13500,
+      "salePrice": null,
+      "discountPercent": null,
+      "stock": 42,
+      "inStock": true,
+      "images": [
+        "https://cdn.zochil.shop/2297f463-11f4-4720-a78f-c50ffe8e5fa6.jpg",
+        "https://cdn.zochil.shop/d91066e9-84c0-401c-a0ff-15c7261bd643.jpg"
+      ],
+      "shortDescription": "хэмжээ: 7.5х9см",
+      "description": "соё вакс /шар буурцагны тосоор хийсэн/",
+      "categoryId": 118417,
+      "categoryName": "Савтай лаа",
+      "rootCategoryId": 118416,
+      "rootCategoryName": "Лаа",
+      "categoryIds": [
+        118417,
+        118416
+      ],
+      "rootCategoryIds": [
+        118416
+      ],
+      "collectionTag": "sculptural-candle",
+      "occasionTags": [
+        "Бүсгүйд бэлэглэх",
+        "Дурсгалын сувинер"
+      ],
+      "giftWrapIncluded": false,
+      "options": [],
+      "featured": false,
+      "sku": "LW-327687"
+    }
+  ]
+}
